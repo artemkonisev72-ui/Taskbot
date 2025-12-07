@@ -1,0 +1,45 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "text": "Хлеб",
+      "completed": true,
+      "created_by": "hsiroulff"
+    },
+    {
+      "id": 3,
+      "text": "молоко",
+      "completed": false,
+      "created_by": "hsiroulff"
+    },
+    {
+      "id": 4,
+      "text": "картошка",
+      "completed": false,
+      "created_by": "hsiroulff"
+    },
+    {
+      "id": 5,
+      "text": "Яйца",
+      "completed": false,
+      "created_by": "User_5561727997"
+    },
+    {
+      "id": 6,
+      "text": "Пельмени",
+      "completed": false,
+      "created_by": "hsiroulff"
+    }
+  ],
+  "users": [
+    {
+      "id": 1459339009,
+      "username": "hsiroulff"
+    },
+    {
+      "id": 5561727997,
+      "username": "Unknown"
+    }
+  ],
+  "next_id": 7
+}
